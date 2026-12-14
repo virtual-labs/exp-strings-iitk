@@ -38,10 +38,10 @@ Program<br><br>
 <img src="images/img5.PNG"><br><br>
 Output<br><br>
 HelloWorld<br><br>
-Program<br><br>
+<!-- Program<br><br>
 <img src="images/img6.PNG"><br><br>
 Output<br><br>
-HelloWorld<br><br>
+HelloWorld<br><br> -->
 <h4>Repetition</h4>This is a unique property of strings in Python programming language. When a string is multiplied with an integer, the characters of string are multiplied the same number of times.<br><br>
 
 Syntax : string * integer<br><br>
@@ -72,5 +72,4 @@ Program<br><br>
 <img src = "images/img10.PNG"><br><br>
 Output<br><br>
 Initial String:<br>
-Hello, I'm a coder<br>
 TypeError: 'str' object does not support item assignment
