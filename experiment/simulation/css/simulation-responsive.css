@@ -1,0 +1,282 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 0;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    min-width: 0;
+    margin: 0;
+    font-family: Ubuntu, sans-serif;
+}
+
+.navbar.navbar-fixed-top {
+    position: relative;
+    top: auto;
+    right: auto;
+    left: auto;
+    z-index: 1;
+    min-height: 0;
+    margin-bottom: 0;
+    border: 0;
+    background: #f05054;
+}
+
+.navbar > .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    min-height: 64px;
+    padding: .5rem 1rem;
+}
+
+.navbar-header {
+    display: none !important;
+}
+
+.navbar-collapse {
+    display: block !important;
+    width: auto;
+    height: auto !important;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+}
+
+.navbar .navbar-left {
+    flex: 0 0 100%;
+    float: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.navbar .navbar-left h1 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(1.2rem, 3vw, 2rem) !important;
+    line-height: 1.2;
+    white-space: normal;
+}
+
+.navbar .navbar-right {
+    float: none !important;
+    margin: 0;
+}
+
+.navbar .navbar-right a {
+    display: inline-flex !important;
+    align-items: center;
+    min-height: 44px;
+    padding: .5rem .75rem !important;
+    color: #fff !important;
+}
+
+body .side {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .6rem;
+    float: none !important;
+    width: 100%;
+    margin: 0 !important;
+    padding: .75rem 1rem 0;
+}
+
+.side a {
+    flex: 0 1 10rem;
+}
+
+.side .btn {
+    width: 100%;
+    min-height: 44px;
+    padding: .6rem .8rem;
+}
+
+body .container-fluid {
+    position: static !important;
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
+}
+
+.straight {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .9rem;
+    width: 100%;
+    height: auto !important;
+    margin: 0 !important;
+}
+
+.block1,
+.block3,
+.block4 {
+    display: block;
+    width: auto !important;
+    min-width: 0;
+    height: auto !important;
+    min-height: 0;
+    margin: 0 !important;
+    padding: 1rem;
+    overflow: visible !important;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: #f2f2f2;
+    box-shadow: 0 3px 12px rgba(32, 44, 64, .06);
+}
+
+.header1,
+.header2,
+.header3 {
+    position: static;
+    display: block;
+    width: auto !important;
+    height: auto;
+    margin: 0 -1rem 1rem;
+    padding: .1rem 1rem .75rem;
+    border: 0;
+    border-bottom: 1px solid #555;
+    border-radius: 0;
+    background: transparent;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.block1 > label {
+    display: block;
+    margin: 0 0 .8rem;
+    overflow-wrap: anywhere;
+}
+
+.block1 > br,
+.tn br {
+    display: none;
+}
+
+.block1 input.form-control {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: .55rem 0 0 !important;
+    padding: .6rem .75rem;
+    font-size: 16px;
+}
+
+.tn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin: 1rem 0 0 !important;
+}
+
+.tn button {
+    width: auto !important;
+    min-width: 64px;
+    min-height: 44px;
+    margin: 0 !important;
+    padding: .6rem .75rem;
+}
+
+.step1 {
+    text-align: left;
+}
+
+.step1 p,
+.block4 p {
+    margin: 0 0 .8rem;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.block4 p:last-child {
+    margin-bottom: 0;
+}
+
+@media (min-width: 700px) {
+    body .container-fluid {
+        padding: 1.25rem;
+    }
+
+    .straight {
+        grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+        gap: 1rem;
+    }
+
+    .block1,
+    .block3 {
+        min-height: 18rem;
+    }
+
+    .block4 {
+        grid-column: 1 / -1;
+        min-height: 12rem;
+    }
+}
+
+@media (min-width: 960px) {
+    body .container-fluid {
+        padding: 1.5rem;
+    }
+
+    .straight {
+        grid-template-columns: minmax(230px, .85fr) minmax(300px, 1.1fr) minmax(280px, 1fr);
+    }
+
+    .block1,
+    .block3,
+    .block4 {
+        min-height: clamp(360px, 60vh, 520px);
+    }
+
+    .block4 {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar > .container {
+        min-height: 56px;
+        padding: .55rem .75rem;
+    }
+
+    .navbar .navbar-left h1 {
+        font-size: 1.2rem !important;
+    }
+
+    body .container-fluid {
+        padding: .75rem;
+    }
+
+    .block1,
+    .block3,
+    .block4 {
+        padding: .85rem;
+    }
+
+    .header1,
+    .header2,
+    .header3 {
+        margin-right: -.85rem;
+        margin-left: -.85rem;
+        padding-right: .85rem;
+        padding-left: .85rem;
+    }
+
+    .side a {
+        flex-basis: calc(50% - .3rem);
+    }
+
+    .tn #btn_1 {
+        flex-basis: 100%;
+    }
+}

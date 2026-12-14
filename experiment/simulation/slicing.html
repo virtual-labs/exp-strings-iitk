@@ -9,7 +9,6 @@
     <script src="js/bootstrap.min.js"></script>
     <link rel="stylesheet" type="text/css" href="css/fonts.css">
 
-</head>
 <style type="text/css">
     .erp {
         display: inline-block;
@@ -361,6 +360,8 @@
         }
     }
 </style>
+<link rel="stylesheet" href="css/simulation-responsive.css">
+</head>
 
 <body style="font-family: Ubuntu;">
     <div class="top">
@@ -392,8 +393,8 @@
                 <div class="header1">Demonstration</div><br> <br><br>
                 <label>Demonstrate the workking of slicing the strings.</label><br>
                 <input type="text" class="form-control input-sm" id="input1" placeholder="Enter the String">
-                <input type="text" class="form-control input-sm" id="input_2" placeholder="Starting index">
-                <input type="text" class="form-control input-sm" id="input_3" placeholder="Ending index">
+                <input type="number" class="form-control input-sm" id="input_2" min="0" step="1" inputmode="numeric" placeholder="Starting index">
+                <input type="number" class="form-control input-sm" id="input_3" min="0" step="1" inputmode="numeric" placeholder="Ending index">
 
                 <br>
                 <div class="tn">
@@ -402,7 +403,6 @@
                     <button class="btn btn-primary" id="btn_3">Reset</button>
                 </div>
             </div>
-        </div>
 
         <div class="block3">
             <div class="header2">Step Execute</div>
@@ -421,6 +421,7 @@
  <p id="res_1" style="display:none;">The Sliced String is :</p>
     <p id="res_2"></p>
   </b>
+        </div>
         </div>
     </div>
     <script src="js/string_slicing.js"></script>
