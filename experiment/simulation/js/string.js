@@ -25,6 +25,9 @@ btn_1.onclick = function(){
   else if(!isNaN(input1.value)){
     alert("!!!!Only Strings are Allowed");
   }
+  else if(input_2.value.length == 0 || !Number.isInteger(Number(input_2.value)) || Number(input_2.value) < 0){
+    alert("Please enter a non-negative whole-number index (0 or greater).");
+  }
   else{
     document.getElementById("step").style.display = "block";
     document.getElementById("btn_1").disabled = true;
