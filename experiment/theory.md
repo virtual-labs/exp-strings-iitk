@@ -68,8 +68,15 @@ len("Hello World"<br>
 It will return 11.<br><br>
 Deleting / updating from a String:<br><br>
 In Python, Updation or deletion of characters from a String is not allowed. This will cause an error because item assignment or item deletion from a String is not supported<br><br>
+<b>Updation example : </b><br>
 Program<br><br>
 <img src = "images/img10.PNG"><br><br>
 Output<br><br>
 Initial String:<br>
-TypeError: 'str' object does not support item assignment
+TypeError: 'str' object does not support item assignment <br><br>
+
+<b>Deletion example : </b><br>
+Program<br><br>
+<img src = "images/deletion.png"><br><br>
+Output<br><br>
+TypeError: TypeError: 'str' object doesn't support item deletion
